@@ -1,0 +1,10 @@
+*.exe
+*.o
+*.obj
+services.csv*
+.vercel/
+.env*
+node_modules/
+__pycache__/
+tests/.build/
+dist/
